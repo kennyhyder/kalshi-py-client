@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kalshi-py-client"
+version = "0.1.0"
+description = "Minimal read-only Python client for the Kalshi REST + WebSocket public market data API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Kenny Hyder", email = "kenny@hyder.me" }]
+keywords = ["kalshi", "prediction-markets", "event-contracts", "sports-betting", "websocket", "rest-api"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+]
+
+[project.optional-dependencies]
+ws = ["websockets>=12.0"]
+http = ["httpx>=0.25"]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/kennyhyder/kalshi-py-client"
+Documentation = "https://github.com/kennyhyder/kalshi-py-client#readme"
+Repository = "https://github.com/kennyhyder/kalshi-py-client"
+Issues = "https://github.com/kennyhyder/kalshi-py-client/issues"
+"Kalshi API docs" = "https://trading-api.readme.io/reference/getting-started"
+"Live odds platform" = "https://sportsbookish.com"
+"Public dataset" = "https://huggingface.co/datasets/kennyhyder/sportsbookish-daily-odds"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["kalshi*"]
